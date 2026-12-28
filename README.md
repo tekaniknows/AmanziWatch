@@ -80,9 +80,7 @@ Development verification:
 
 ## Project Background
 
-AmanziWatch is a portfolio rebuild of an IoT hackathon project
-associated with the 2026 MICT SETA National Skills Challenge
-Hackathon in the Northern Cape.
+AmanziWatch is an independently developed personal project inspired by my participation in the 2026 MICT SETA National Skills Challenge Hackathon. This implementation was designed and built independently and is separate from the original team project.
 
 ## Current Limitations
 
@@ -96,3 +94,4 @@ Hackathon in the Northern Cape.
 ## Author
 
 Tekani Fortune Hlongwane
+
