@@ -95,3 +95,16 @@ AmanziWatch is an independently developed personal project inspired by my partic
 
 Tekani Fortune Hlongwane
 
+
+## Live Deployment
+
+- Live application: https://amanzi-watch-topaz.vercel.app
+- Backend API: https://amanziwatch.onrender.com
+- API documentation: https://amanziwatch.onrender.com/docs
+
+The frontend is hosted on Vercel, the backend on Render,
+and the database on Supabase.
+
+This is a portfolio demonstration using simulated IoT sensors.
+The free backend may experience cold-start delays, and live
+sensor readings require the simulator to be running.
